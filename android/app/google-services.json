@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1095192915998",
+    "project_id": "photoshare-d6de5",
+    "storage_bucket": "photoshare-d6de5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095192915998:android:ad5b7b24443d5da4987e0f",
+        "android_client_info": {
+          "package_name": "com.example.flutter_projects"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvXz8UdWmfdBAciXhaW6uiuCvfwekirw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
